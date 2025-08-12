@@ -1,0 +1,58 @@
+@layer components {
+  .content {
+    width: 100%;
+    flex: 1 1 0;
+    background-color: white;
+    min-height: 500px;
+    padding: 0.75rem;
+    box-shadow:
+      inset 0 2px 4px rgba(135, 135, 135, 0.35),
+      inset 0 5px 8px rgba(215, 215, 215, 0.3),
+      inset 0 -2px 4px rgba(135, 135, 135, 0.65),
+      inset 0 -6px 6px rgba(215, 215, 215, 0.55);
+    position: relative;
+    border-radius: 20px;
+  }
+
+  @media (min-width: 768px) {
+    .content {
+      padding: 1rem 1.75rem;
+      flex-grow: 0.75;
+      max-width: 75%;
+    }
+  }
+
+  .toolbar {
+    margin: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .toolbar li {
+    cursor: pointer;
+  }
+
+  .toolbar img {
+    width: 1.75rem;
+  }
+
+  @media (min-width: 768px) {
+    .toolbar img {
+      width: 2.25rem;
+    }
+  }
+
+  .title {
+    border-bottom: 2px solid var(--color-primary);
+    padding: 0.25rem 1rem;
+  }
+
+  @media (min-width: 768px) {
+    .title {
+      padding-top: 1rem;
+      padding-bottom: 1rem;
+    }
+  }
+}
